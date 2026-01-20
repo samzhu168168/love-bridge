@@ -1,0 +1,83 @@
+/* 全局: 深邃浪漫 */
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background-color: #0f0505; /* 极深的暗红色背景 */
+    font-family: 'Georgia', serif; /* 衬线体，更优雅 */
+    color: #ffd1dc; /* 淡玫瑰粉色文字 */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.container { max-width: 600px; padding: 20px; }
+
+.sub-text {
+    font-size: 0.7rem;
+    letter-spacing: 4px;
+    color: #ff6b6b; /* 亮粉红色点缀 */
+    margin-bottom: 30px;
+    text-transform: uppercase;
+}
+
+h1 {
+    font-size: 2.5rem;
+    font-weight: normal;
+    font-style: italic;
+    margin-bottom: 20px;
+    color: #fff0f5;
+    line-height: 1.3;
+    text-shadow: 0 0 10px rgba(255, 105, 180, 0.2);
+}
+
+.description {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #cca8b0;
+    margin-bottom: 50px;
+    font-family: sans-serif; /* 副文案用无衬线体易读 */
+}
+
+/* 按钮: 玫瑰金+心跳 */
+.enter-btn {
+    display: inline-block;
+    padding: 16px 45px;
+    background: transparent;
+    border: 1px solid #ff99cc;
+    color: #ff99cc;
+    text-decoration: none;
+    font-size: 1rem;
+    letter-spacing: 2px;
+    border-radius: 50px; /* 圆角设计 */
+    transition: all 0.3s ease;
+    animation: heartbeat 2s infinite ease-in-out;
+}
+
+.enter-btn:hover {
+    background-color: #ff99cc;
+    color: #3e0000;
+    box-shadow: 0 0 25px rgba(255, 153, 204, 0.6);
+}
+
+.security-note {
+    margin-top: 20px;
+    font-size: 0.8rem;
+    color: #7a4a4a;
+    font-style: italic;
+}
+
+/* 动画定义 */
+.fade-in { opacity: 0; animation: fadeIn 1.5s forwards; }
+.delay-1 { animation-delay: 0.5s; }
+.delay-2 { animation-delay: 1.5s; }
+
+@keyframes fadeIn { to { opacity: 1; } }
+
+/* 模拟心跳 */
+@keyframes heartbeat {
+    0% { transform: scale(1); box-shadow: 0 0 0 rgba(255, 153, 204, 0); }
+    50% { transform: scale(1.05); box-shadow: 0 0 10px rgba(255, 153, 204, 0.3); }
+    100% { transform: scale(1); box-shadow: 0 0 0 rgba(255, 153, 204, 0); }
+}
